@@ -1,9 +1,9 @@
-Home Assistant Lovelace-like appearance and functionality:
-![kép](https://user-images.githubusercontent.com/1550668/112620845-53765780-8e29-11eb-8da8-3f1ceb934ca9.png)
-![kép](https://user-images.githubusercontent.com/1550668/112620966-786aca80-8e29-11eb-8e9c-228f794586bb.png)
+Home Assistant Lovelace-like appearance and functionality:<br>
+![kép](https://user-images.githubusercontent.com/1550668/112620845-53765780-8e29-11eb-8da8-3f1ceb934ca9.png)<br>
+![kép](https://user-images.githubusercontent.com/1550668/112620966-786aca80-8e29-11eb-8e9c-228f794586bb.png)<br>
 ![kép](https://user-images.githubusercontent.com/1550668/112621038-920c1200-8e29-11eb-97c0-0a9d162a4dcd.png)
 
-Currently you need to compile your own hasp-lvgl firmware with [embedded MDI icons](https://github.com/nagyrobi/files/tree/main/MaterialDesignIcons-4-hasp-lvgl) to have this running.
+Currently you need to [compile your own](https://github.com/fvanroie/hasp-lvgl#cloning) hasp-lvgl firmware with [embedded MDI icons](https://github.com/nagyrobi/files/tree/main/MaterialDesignIcons-4-hasp-lvgl) to have this running.
 
 jsonl for hasp-lvgl:
 ```
