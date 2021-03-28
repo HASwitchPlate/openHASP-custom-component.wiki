@@ -23,7 +23,7 @@ You can of course omit the second label object with the unit and use the same fo
 {"page":0,"comment":"---------- All pages ----------"}
 {"obj":"label","id":4,"x":175,"y":5,"h":30,"w":62,"text":"00.0°C","align":2,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 ```
-In component configuration all you will add the unit to the value using the template:
+In component configuration you will add the unit to the value using the template:
 ```yaml
     objects:
       - obj: "p0b4"
