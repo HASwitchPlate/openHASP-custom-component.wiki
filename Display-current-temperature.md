@@ -14,7 +14,7 @@ In component configuration all you need is:
     objects:
       - obj: "p0b4"
         properties:
-          "text": "{{ states('sensor.halo_homerseklet') }}"
+          "text": "{{ states('sensor.my_room_temperature') }}"
 ```
 
 ### Note:
@@ -28,6 +28,6 @@ In component configuration all you will add the unit to the value using the temp
     objects:
       - obj: "p0b4"
         properties:
-          "text": "{{ states('sensor.halo_homerseklet') }}°C"
+          "text": "{{ states('sensor.my_room_temperature') }}°C"
 ```
 
