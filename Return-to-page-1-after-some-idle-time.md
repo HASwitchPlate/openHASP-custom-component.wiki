@@ -1,9 +1,9 @@
-## Return to page 1 after some idle time
+## Return to home page after some idle time
 
-Apart from the idle times controlling backlight levels, one may want to return to home page after a while. 
+Apart from the idle times controlling backlight levels, one may want to return to page 1 after a while. 
 
 ```yaml
-- alias: lanbon-back-to-page-1
+- alias: plate-back-to-page-1
   trigger:
     - platform: template
       value_template: "{{ state_attr('hasp_lvgl.plate_my_room','idle') }}"
