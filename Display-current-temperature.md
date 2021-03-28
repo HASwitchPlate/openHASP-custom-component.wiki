@@ -1,7 +1,7 @@
 ## Display current temperature
 ![kép](https://user-images.githubusercontent.com/1550668/112750703-72f8b600-8fca-11eb-86af-a9abf16b6cea.png)
 
-The easiest example is to display the state of a sensor from Home Assistant.
+The easiest example is to display the state of a temperature sensor from Home Assistant.
 
 In hasp-lvgl create a label object to display the temperature value, and a separate label object to display the unit:
 ```
