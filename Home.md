@@ -9,3 +9,4 @@
 - [Generic thermostat](Generic-thermostat)
 ## Automation examples
 - [Turn on moodlight when backlight off during the night](Turn-on-moodlight-when-backlight-off-during-the-night)
+- [Return to home page after some idle time](Return-to-page-1-after-some-idle-time)
