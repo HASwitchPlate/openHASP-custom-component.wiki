@@ -11,24 +11,24 @@ Put your `light.plate_my_room_moodlight` to a Lovelace card entity row and selec
 - alias: lanbon-moodlight-on
   trigger:
     - platform: state
-      entity_id: light.plate_my_room_backlight
+      entity_id: light.hasp_lvgl_plate_my_room_backlight
       from: 'on'
       to: 'off'
   action:
     - service: light.turn_on
       target:
-        entity_id: light.plate_my_room_moodlight
+        entity_id: light.hasp_lvgl_plate_my_room_moodlight
 
 - alias: lanbon-moodlight-off
   trigger:
     - platform: state
-      entity_id: light.plate_my_room_backlight
+      entity_id: light.hasp_lvgl_plate_my_room_backlight
       from: 'off'
       to: 'on'
   action:
     - service: light.turn_off
       target:
-        entity_id: light.plate_my_room_moodlight
+        entity_id: light.hasp_lvgl_plate_my_room_moodlight
 
 - alias: "lanbon-night"
   trigger:
