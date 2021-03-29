@@ -1,6 +1,3 @@
-# Documentation
-- 
-
 # Examples
 ## Configuration examples
 - [Display current temperature](Display-current-temperature)
