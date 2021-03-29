@@ -6,7 +6,7 @@ Apart from the idle times controlling backlight levels, one may want to return t
 - alias: plate-back-to-page-1
   trigger:
     - platform: template
-      value_template: "{{ state_attr('hasp_lvgl.plate_my_room','idle') }}"
+      value_template: "{{ state_attr('hasp_lvgl.plate_my_room','idle') != 'off' }}"
       for: "00:05:00"
   condition:
     - condition: template
