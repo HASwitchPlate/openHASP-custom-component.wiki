@@ -93,7 +93,6 @@ relevant **hasp-lvgl-custom-component config:**
             {{ "\uF04B" | e }}
             {%-endif %}
           "text_opa": "{{ '80' if (is_state('media_player.sound_my_room','unavailable') or is_state('media_player.sound_my_room','unknown')) else '255' }}"
-      - obj: "p6b8"
         event:
           "down":
             service: media_player.media_play_pause
