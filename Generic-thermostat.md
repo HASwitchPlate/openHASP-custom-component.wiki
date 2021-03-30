@@ -2,7 +2,7 @@
 ![picture](https://user-images.githubusercontent.com/1550668/112160012-09536300-8bea-11eb-867d-53c64894c324.png)
 <br>Arc can be dragged by the handle, precise set possible from the buttons. Note that the `min`, `max` and `val` values of the arc are multiplied and divided by 10 when set and read, because [LVGL only suppports integers](https://github.com/fvanroie/hasp-lvgl/issues/81) for object values. By multiplying and dividing by 10, it becomes possible to set decimal values for climate temperature.
 
-**hasp-lvgl config:** (screen size 240x320) 
+relevant **hasp-lvgl config:** (screen size 240x320) 
 ```text
 {"page":2,"comment":"---------- Page 2 ----------"}
 {"obj":"arc","id":3,"x":20,"y":75,"w":200,"h":200,"min":180,"max":250,"border_side":0,"type":0,"rotation":0,"start_angle":135,"end_angle":45,"start_angle1":135,"end_angle1":45,"value_font":28,"value_color":"#2C3E50","adjustable":"true"}
@@ -11,7 +11,7 @@
 {"obj":"btn","id":6,"x":147,"y":162,"w":25,"h":25,"toggle":false,"text":"+","text_font":28,"align":1}
 {"obj":"label","id":7,"x":60,"y":120,"w":120,"h":30,"text":"Status","align":1,"padh":50}
 ```
-**hasp-lvgl-custom-component config:**
+relevant **hasp-lvgl-custom-component config:**
 ```yaml
       - obj: "p2b3"
         properties:
