@@ -1,5 +1,5 @@
-## Display current temperature
-![kép](https://user-images.githubusercontent.com/1550668/112750703-72f8b600-8fca-11eb-86af-a9abf16b6cea.png)
+## Display clock and temperature
+![image](https://user-images.githubusercontent.com/1550668/112988733-7162f580-9164-11eb-827d-f18f5a61b09b.png)
 
 The easiest example is to display the state of a temperature sensor from Home Assistant.
 
@@ -8,6 +8,7 @@ In hasp-lvgl create a label object to display the temperature value, and a separ
 {"page":0,"comment":"---------- All pages ----------"}
 {"obj":"label","id":4,"x":175,"y":5,"h":30,"w":45,"text":"00.0","align":2,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 {"obj":"label","id":5,"x":220,"y":5,"h":30,"w":45,"text":"°C","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
+{"obj":"label","id":6,"x":3,"y":5,"h":30,"w":62,"text":"00:00","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 ```
 In component configuration all you need is:
 ```yaml
@@ -15,6 +16,9 @@ In component configuration all you need is:
       - obj: "p0b4"
         properties:
           "text": "{{ states('sensor.my_room_temperature') }}"
+      - obj: "p0b6"
+        properties:
+          "text": "{{ states('sensor.time') }}"
 ```
 
 ### Note:
