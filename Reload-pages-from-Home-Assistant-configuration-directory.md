@@ -28,7 +28,7 @@ In the example automation below i've created an [input_boolean](https://www.home
         entity_id: hasp_lvgl.plate_my_room
     - service: hasp_lvgl.load_pages
       data:
-        path: /config/hasp-lvgl/pages_v4.jsonl
+        path: /config/hasp-lvgl/pages_my_room_v1.jsonl
       target:
         entity_id: hasp_lvgl.plate_my_room
     - service: input_boolean.turn_off
