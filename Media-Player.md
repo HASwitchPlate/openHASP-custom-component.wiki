@@ -89,11 +89,9 @@ relevant **hasp-lvgl-custom-component config:**
           "text": >
             {% if is_state('media_player.sound_my_room', 'playing') %}
             {{ "\uF04C" | e }}
-            {%-elif is_state('media_player.sound_my_room', 'idle') %}
+            {%-else %}
             {{ "\uF04B" | e }}
-            {%-elif is_state('media_player.sound_my_room', 'paused') %}
-            {{ "\uF04B" | e }}
-            {% endif %}
+            {%-endif %}
           "text_opa": "{{ '80' if (is_state('media_player.sound_my_room','unavailable') or is_state('media_player.sound_my_room','unknown')) else '255' }}"
       - obj: "p6b8"
         event:
