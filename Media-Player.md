@@ -118,4 +118,4 @@ relevant **hasp-lvgl-custom-component config:**
               entity_id: media_player.sound_my_room
               volume_level: "{{ val | int / 100 }}"
 ```
-Note that the `val` value of the slider is multiplied and divided by 100 when set and read, because [LVGL only suppports integers](https://github.com/fvanroie/hasp-lvgl/issues/81) for object values. By multiplying and dividing by 100, it becomes possible to set volume between 0 and 1 as required by Home Assistant.
+Note that the `val` value of the slider is multiplied and divided by 100 when read and set, because [LVGL only suppports integers](https://github.com/fvanroie/hasp-lvgl/issues/81) for object values. By multiplying and dividing by 100, it becomes possible to set volume between 0 and 1 as required by Home Assistant.
