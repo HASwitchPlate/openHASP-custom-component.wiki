@@ -11,7 +11,7 @@ homeassistant:
 
 With the [services](https://github.com/dgomes/hasp-lvgl-custom-component#component-specific-services) `hasp_lvgl.clear_page` and `hasp_lvgl.load_pages` you can clear one or all the pages of your plate, and reload their configuration from the server, respectively.
 
-In the example automation below i've created an [input_boolean](https://www.home-assistant.io/integrations/input_boolean/) named `load_pages_plate_my_room` in order to have a switch in Lovelace UI to trigger this manually.
+For the example automation below i've created an [input_boolean](https://www.home-assistant.io/integrations/input_boolean/) named `load_pages_plate_my_room` in order to have a switch in Lovelace UI to trigger this manually.
 
 ```yaml
 - alias: lanbon-teszt-reload-pages
