@@ -63,8 +63,8 @@ relevant **hasp-lvgl-custom-component config:**
 
       - obj: "p6b4" # progressbar
         properties:
-          "max": "{{ state_attr('media_player.sound_my_room','media_duration') }}"
-          "val": "{{ state_attr('media_player.sound_my_room','media_position') }}"
+          "max": "{{ state_attr('media_player.sound_my_room','media_duration') if state_attr('media_player.sound_my_room','media_duration') else 0 }}"
+          "val": "{{ state_attr('media_player.sound_my_room','media_position') if state_attr('media_player.sound_my_room','media_position') else 0 }}"
 
       - obj: "p6b7" # prev
         properties:
