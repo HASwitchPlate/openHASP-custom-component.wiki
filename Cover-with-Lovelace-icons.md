@@ -5,7 +5,7 @@ Home Assistant Lovelace-like appearance and functionality:<br>
 
 Currently you need to [compile your own](https://github.com/fvanroie/hasp-lvgl#cloning) hasp-lvgl firmware with [embedded MDI icons](https://github.com/nagyrobi/files/tree/main/MaterialDesignIcons-4-hasp-lvgl) to have this running.
 
-jsonl for hasp-lvgl:
+relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
 {"page":5,"comment":"---------- Page 5 ----------"}
 {"obj":"label","id":2,"x":10,"y":10,"w":30,"h":30,"text":"\u113d","align":1,"text_font":26}
@@ -15,7 +15,7 @@ jsonl for hasp-lvgl:
 {"obj":"btn","id":6,"x":205,"y":7,"w":30,"h":30,"toggle":false,"text":"\u0065","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
 ```
 
-Configuration of hasp-lvgl-custom-component for the appropriate objects:
+relevant **hasp-lvgl-custom-component config:**
 ```yaml
       - obj: "p5b2"
         properties:
