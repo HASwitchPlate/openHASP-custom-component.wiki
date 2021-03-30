@@ -5,7 +5,7 @@ The dropdown lists containing the available sources and sound modes of the playe
 Player availability is shown by the opacity of the buttons. Player state (play/pause) is shown by the middle button.<br>
 UI theme set to `Hasp Light` in plate's web interface.
 
-**hasp-lvgl config:** (screen size 240x320) 
+relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
 {"page":6,"id":1,"obj":"btn","x":0,"y":0,"w":240,"h":30,"text":"MEDIA PLAYER","value_font":22,"bg_color":"#2C3E50","text_color":"#FFFFFF","radius":0,"border_side":0,"enabled":0}
 {"page":6,"id":2,"obj":"btn","x":5,"y":35,"w":230,"h":30,"text":"-","mode":"scroll","align":1,"text_color":"#FFFFFF","border_side":0,"enabled":0}
@@ -19,7 +19,7 @@ UI theme set to `Hasp Light` in plate's web interface.
 {"page":6,"id":10,"obj":"slider","x":8,"y":248,"w":224,"h":20,"adjustable":"true","min":0,"max":100}
 ```
 
-**hasp-lvgl-custom-component config:**
+relevant **hasp-lvgl-custom-component config:**
 ```yaml
       - obj: "p6b2" # artist
         properties:
