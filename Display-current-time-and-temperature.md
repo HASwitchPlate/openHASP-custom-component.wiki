@@ -10,7 +10,7 @@ In hasp-lvgl create a label object to display the temperature value, a separate 
 {"obj":"label","id":5,"x":220,"y":5,"h":30,"w":45,"text":"°C","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 {"obj":"label","id":6,"x":3,"y":5,"h":30,"w":62,"text":"00:00","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 ```
-In component configuration all you need is:
+In component configuration all you need for the objects is:
 ```yaml
     objects:
       - obj: "p0b4"
