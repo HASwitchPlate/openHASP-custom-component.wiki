@@ -1,6 +1,6 @@
-## Reload pages from Home Assistant configuration directory
+## Reload design pages from Home Assistant configuration directory
 
-It's possible to store the `pages.jsonl` plate configuration files in a central location, namely your Home Assistant server. Practically you can do this by creating a directory where your `configuration.yaml` resides, say `hasp-lvgl` and you can drop your `pages.jsonl` files there for all your plates.
+It's possible to store the `pages.jsonl` plate design configuration files in a central location, namely your Home Assistant server. Practically you can do this by creating a directory where your `configuration.yaml` resides, say `hasp-lvgl` and you can drop your `pages.jsonl` files there for all your plates.
 
 You need to allow Home Assistant components to access this directory, this can be done in `configuration.yaml` with this directive:
 ```yaml
@@ -40,10 +40,10 @@ If you omit the `hasp_lvgl.clear_page` service completely, the objects will be u
 
 If you omit lines `data:` and `page: 1`, all pages will be cleared.
 
-
-To trigger pages reloading when Home Assistant starts, you can use this in your automation:
+To trigger this automation when Home Assistant starts, you can use this in your automation:
 ```yaml
   trigger:
     - platform: homeassistant
       event: start
 ```
+_Note:_ You can also use the `path` directive in the component config to load the design configuration at Home Assistant start, but that won't clear the existing pages (it assumes the pages are empty). 
