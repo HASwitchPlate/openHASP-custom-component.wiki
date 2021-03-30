@@ -35,3 +35,4 @@ In component configuration you will add the unit to the value using the template
           "text": "{{ states('sensor.my_room_temperature') }}°C"
 ```
 
+All these being on page 0 means that they will appear on all the pages.
