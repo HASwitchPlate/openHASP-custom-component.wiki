@@ -1,6 +1,6 @@
 # Examples
 ## Configuration examples
-- [Display current temperature](Display-current-temperature)
+- [Display clock and temperature](Display-current-time-and-temperature)
 - [Cover with state feedback](Cover-with-state-feedback)
 - [Cover with Lovelace icons](Cover-with-Lovelace-icons)
 - [Generic thermostat / climate](Generic-thermostat)
