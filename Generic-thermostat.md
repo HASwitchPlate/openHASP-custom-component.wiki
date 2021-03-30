@@ -29,6 +29,10 @@
         properties:
           "options": >
             {%for mode in state_attr('climate.thermostat_1','hvac_modes')%}{{mode+"\n"|e}}{%-if not loop.last%}{%-endif%}{%-endfor%}
+          "val": >
+            {%for source in state_attr('climate.thermostat_1','hvac_modes')%}
+            {{loop.index -1 if source == states('climate.thermostat_1') }}
+            {%-endfor%}
         event:
           "changed":
             service: climate.set_hvac_mode
