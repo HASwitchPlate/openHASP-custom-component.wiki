@@ -21,7 +21,7 @@
 
 ### Input select (self-populating from Home Assistant)
 
-{"page":7,"id":2,"obj":"dropdown","x":5,"y":40,"w":230,"h":30,"options":""}
+`{"page":7,"id":2,"obj":"dropdown","x":5,"y":40,"w":230,"h":30,"options":""}`
 
 ```yaml
       - obj: "p7b2" # input_select
