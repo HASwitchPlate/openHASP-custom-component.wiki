@@ -2,7 +2,7 @@
 
 It's possible to store the `pages.jsonl` plate design configuration files in a central location, namely your Home Assistant server. Practically you can do this by creating a directory where your `configuration.yaml` resides, say `hasp-lvgl` and you can drop your `pages.jsonl` files there for all your plates.
 
-You need to allow Home Assistant components to access this directory, this can be done in `configuration.yaml` with this directive:
+You need to allow Home Assistant components to access this directory, this can be done in `configuration.yaml` with this directive (in case of hassio looks like this) :
 ```yaml
 homeassistant:
   allowlist_external_dirs: 
