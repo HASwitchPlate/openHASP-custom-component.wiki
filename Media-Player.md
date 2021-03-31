@@ -7,7 +7,6 @@ UI theme set to `Hasp Light` in plate's web interface.
 
 relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
-{"page":6,"id":1,"obj":"btn","x":0,"y":0,"w":240,"h":30,"text":"MEDIA PLAYER","value_font":22,"bg_color":"#2C3E50","text_color":"#FFFFFF","radius":0,"border_side":0,"enabled":0}
 {"page":6,"id":2,"obj":"btn","x":5,"y":35,"w":230,"h":30,"text":"-","mode":"scroll","align":1,"text_color":"#FFFFFF","border_side":0,"enabled":0}
 {"page":6,"id":3,"obj":"btn","x":5,"y":70,"w":230,"h":30,"text":"-","mode":"scroll","align":1,"text_color":"#FFFFFF","border_side":0,"enabled":0}
 {"page":6,"id":4,"obj":"bar","x":5,"y":107,"w":230,"h":10,"min":0,"max":100}
