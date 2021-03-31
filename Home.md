@@ -3,6 +3,7 @@
 - [Display clock and temperature](Display-current-time-and-temperature)
 - [Some basic controls](Basic-controls)
 - [Page navigation](Page-navigation)
+- [RGB light color](Light-color)
 - [Generic thermostat / climate](Generic-thermostat)
 - [Cover with state feedback](Cover-with-state-feedback)
 - [Cover with Lovelace icons](Cover-with-Lovelace-icons)
