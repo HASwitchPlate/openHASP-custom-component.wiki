@@ -1,6 +1,6 @@
 ## Media Player control
 
-![image](https://user-images.githubusercontent.com/1550668/112985482-89387a80-9160-11eb-9aea-04236543951d.png)<br>
+![image](https://user-images.githubusercontent.com/1550668/113099789-cd785900-91fa-11eb-8a67-ca2f54e1d76e.png)<br>
 The dropdown lists containing the available sources and sound modes of the player get populated automatically by the values existing on the player, also the actually selected value is in sync with the values selected in Home Assistant.<br>
 Player availability is shown by the opacity of the buttons. Player state (play/pause) is shown by the middle button.<br>
 UI theme set to `Hasp Light` in plate's web interface.
@@ -28,6 +28,11 @@ relevant **hasp-lvgl-custom-component config:**
       - obj: "p6b3" # title
         properties:
           "text": "{{ state_attr('media_player.sound_my_room','media_title') if state_attr('media_player.sound_my_room','media_title') else '-' }}"
+
+      - obj: "p6b4" # progressbar
+        properties:
+          "max": "{{ state_attr('media_player.sound_my_room','media_duration') | int }}"
+          "val": "{{ state_attr('media_player.sound_my_room','media_position') | int }}"
 
       - obj: "p6b5" # sources list
         properties:
@@ -60,11 +65,6 @@ relevant **hasp-lvgl-custom-component config:**
             data:
               entity_id: media_player.sound_my_room
               sound_mode: "{{ text }}"
-
-      - obj: "p6b4" # progressbar
-        properties:
-          "max": "{{ state_attr('media_player.sound_my_room','media_duration') | int }}"
-          "val": "{{ state_attr('media_player.sound_my_room','media_position') | int }}"
 
       - obj: "p6b7" # prev
         properties:
