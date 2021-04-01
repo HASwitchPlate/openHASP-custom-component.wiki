@@ -1,7 +1,7 @@
 ## Display clock and temperature
 ![image](https://user-images.githubusercontent.com/1550668/112988733-7162f580-9164-11eb-827d-f18f5a61b09b.png)
 
-The easiest example is to display the state of a clock and a temperature sensor from Home Assistant.
+The easiest example is to display the state of a clock and a temperature sensor from Home Assistant, using _label_ objects in hasp-lvgl.
 
 In hasp-lvgl create a label object to display the temperature value, a separate label object to display the unit and a third label object for the clock:
 ```
