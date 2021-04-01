@@ -13,7 +13,7 @@ relevant **hasp-lvgl config:** (screen size 240x320)
 ```
 relevant **hasp-lvgl-custom-component config:**
 ```yaml
-      - obj: "p2b3"
+      - obj: "p2b3" # the arc with the value in the middle
         properties:
           "val": "{{ state_attr('climate.thermostat_1','temperature') * 10 | int }}"
           "value_str": "{{ state_attr('climate.thermostat_1','temperature') }}"
@@ -25,7 +25,8 @@ relevant **hasp-lvgl-custom-component config:**
             data:
               entity_id: climate.thermostat_1
               temperature: "{{ val | int / 10 }}"
-      - obj: "p2b4"
+
+      - obj: "p2b4" # the dropdown with heating modes
         properties:
           "options": >
             {%for mode in state_attr('climate.thermostat_1','hvac_modes')%}{{mode+"\n"|e}}{%-if not loop.last%}{%-endif%}{%-endfor%}
@@ -39,22 +40,28 @@ relevant **hasp-lvgl-custom-component config:**
             data:
               entity_id: climate.thermostat_1
               hvac_mode: "{{ text }}"
-      - obj: "p2b5"
+
+      - obj: "p2b5" # the minus button
         event:
           "down":
             service: climate.set_temperature
             data:
               entity_id: climate.thermostat_1
               temperature: "{{ state_attr('climate.thermostat_1','temperature') - state_attr('climate.thermostat_1','target_temp_step') | float}}" 
-      - obj: "p2b6"
+
+      - obj: "p2b6" # the plus button
         event:
           "down":
             service: climate.set_temperature
             data:
               entity_id: climate.thermostat_1
               temperature: "{{ state_attr('climate.thermostat_1','temperature') + state_attr('climate.thermostat_1','target_temp_step') | float}}" 
-      - obj: "p2b7"
+
+      - obj: "p2b7" # label with the current heating status
         properties:
           "text": "{{ state_attr('climate.thermostat_1','hvac_action') }}"
 ```
-
+The objects self-populate with the supported attributes of the climate in Home Assistant:
+- the arc min and max get the min and max temperatures 
+- the dropdown gets the available heating modes, and changes accordingly during operation
+- the plus and minus buttons increase and decrease the temperature by the temperature step defined by the climate
