@@ -22,3 +22,6 @@ relevant **hasp-lvgl-custom-component config:**
               entity_id: light.hasp_lvgl_plate_my_room_moodlight
               rgb_color: "[{{ r }},{{ g }},{{ b }}]"
 ```
+The `color` property gets updated from the `rgb_color` attriburte of `light.hasp_lvgl_plate_my_room_moodlight`. The R, G and B decimal color values are converted to hexadecimal html color code using a template whenever the color of the light changes in Home Assistant.
+
+Whenever somebody changes the color of the `cpicker` object on the plate, the light in Home Assustant gets updated with `rgb_color` values received in the MQTT message.
