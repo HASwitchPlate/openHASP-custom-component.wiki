@@ -1,6 +1,6 @@
 ## Media Player control
 
-![kép](https://user-images.githubusercontent.com/1550668/113398299-a9ee1380-939e-11eb-85f1-de0bb75b7dc3.png)<br>
+![kép](https://user-images.githubusercontent.com/1550668/113399036-d5bdc900-939f-11eb-8534-643b5a7bfa7b.png)<br>
 The dropdown lists containing the available sources and sound modes of the player get populated automatically by the values existing on the player, also the actually selected value is in sync with the values selected in Home Assistant.<br>
 Player availability is shown by the opacity of the buttons. Player state (play/pause) is shown by the middle button.<br>
 UI theme set to `Hasp Light` in plate's web interface.
@@ -8,12 +8,12 @@ UI theme set to `Hasp Light` in plate's web interface.
 relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
 {"page":6,"id":1,"obj":"btn","x":0,"y":0,"w":240,"h":30,"text":"MY ROOM","value_font":22,"bg_color":"#2C3E50","text_color":"#FFFFFF","radius":0,"border_side":0,"enabled":0}
-{"page":6,"id":11,"obj":"obj","x":5,"y":35,"w":200,"h":70}
+{"page":6,"id":11,"obj":"obj","x":5,"y":35,"w":200,"h":84}
 {"page":6,"id":2,"obj":"label","x":5,"y":45,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
-{"page":6,"id":3,"obj":"label","x":5,"y":75,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
+{"page":6,"id":3,"obj":"label","x":5,"y":80,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
 {"page":6,"id":4,"obj":"bar","x":5,"y":108,"w":200,"h":11,"min":0,"max":100}
-{"page":6,"id":5,"obj":"dropdown","x":5,"y":125,"w":120,"h":30,"options":"Source1\nSource2\nSource3"}
-{"page":6,"id":6,"obj":"dropdown","x":130,"y":125,"w":75,"h":30,"options":"Jazz\nPop\nRock"}
+{"page":6,"id":5,"obj":"dropdown","x":5,"y":128,"w":120,"h":30,"options":"Source1\nSource2\nSource3"}
+{"page":6,"id":6,"obj":"dropdown","x":130,"y":128,"w":75,"h":30,"options":"Jazz\nPop\nRock"}
 {"page":6,"id":7,"obj":"btn","x":5,"y":170,"w":50,"h":60,"toggle":false,"text":"\uF048","text_font":28}
 {"page":6,"id":8,"obj":"btn","x":63,"y":170,"w":83,"h":60,"toggle":false,"text":"\uF04B","text_font":28}
 {"page":6,"id":9,"obj":"btn","x":154,"y":170,"w":50,"h":60,"toggle":false,"text":"\uF051","text_font":28}
