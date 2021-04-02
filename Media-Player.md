@@ -8,8 +8,8 @@ UI theme set to `Hasp Light` in plate's web interface.
 relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
 {"page":6,"id":1,"obj":"obj","x":5,"y":35,"w":200,"h":84}
-{"page":6,"id":2,"obj":"label","x":5,"y":45,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
-{"page":6,"id":3,"obj":"label","x":5,"y":80,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
+{"page":6,"id":2,"obj":"label","x":7,"y":45,"w":196,"h":30,"text":"-","mode":"scroll","align":1}
+{"page":6,"id":3,"obj":"label","x":7,"y":80,"w":196,"h":30,"text":"-","mode":"scroll","align":1}
 {"page":6,"id":4,"obj":"bar","x":5,"y":108,"w":200,"h":11,"min":0,"max":100}
 {"page":6,"id":5,"obj":"dropdown","x":5,"y":128,"w":120,"h":30,"options":"Source1\nSource2\nSource3"}
 {"page":6,"id":6,"obj":"dropdown","x":130,"y":128,"w":75,"h":30,"options":"Jazz\nPop\nRock"}
