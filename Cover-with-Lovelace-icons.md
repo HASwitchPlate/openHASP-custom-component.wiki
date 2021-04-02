@@ -7,12 +7,11 @@ Currently you need to [compile your own](https://github.com/fvanroie/hasp-lvgl#c
 
 relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
-{"page":5,"comment":"---------- Page 5 ----------"}
-{"obj":"label","id":2,"x":10,"y":10,"w":30,"h":30,"text":"\u113d","align":1,"text_font":26}
-{"obj":"label","id":3,"x":50,"y":13,"w":60,"h":30,"text":"My Cover","align":1,"text_font":16}
-{"obj":"btn","id":4,"x":125,"y":7,"w":30,"h":30,"toggle":false,"text":"\u007d","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
-{"obj":"btn","id":5,"x":165,"y":7,"w":30,"h":30,"toggle":false,"text":"\u04fb","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
-{"obj":"btn","id":6,"x":205,"y":7,"w":30,"h":30,"toggle":false,"text":"\u0065","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
+{"page":5,"id":2,"obj":"label","x":10,"y":10,"w":30,"h":30,"text":"\u113d","align":1,"text_font":26}
+{"page":5,"id":3,"obj":"label","x":50,"y":13,"w":60,"h":30,"text":"My Cover","align":1,"text_font":16}
+{"page":5,"id":4,"obj":"btn","x":125,"y":7,"w":30,"h":30,"toggle":false,"text":"\u007d","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
+{"page":5,"id":5,"obj":"btn","x":165,"y":7,"w":30,"h":30,"toggle":false,"text":"\u04fb","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
+{"page":5,"id":6,"obj":"btn","x":205,"y":7,"w":30,"h":30,"toggle":false,"text":"\u0065","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
 ```
 
 relevant **hasp-lvgl-custom-component config:**
