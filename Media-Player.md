@@ -5,7 +5,7 @@ The labels with artist and title are scrolling, the progressbar fills if the med
 Player availability is shown by the opacity of the buttons. Player state (play/pause) is shown by the middle button.<br>
 UI theme set to `Hasp Light` in plate's web interface.
 
-relevant **hasp-lvgl config:** (screen size 240x320) 
+relevant **openHASP config:** (screen size 240x320) 
 ```
 {"page":6,"id":1,"obj":"obj","x":5,"y":35,"w":200,"h":84}
 {"page":6,"id":2,"obj":"label","x":7,"y":45,"w":196,"h":30,"text":"-","mode":"scroll","align":1}
@@ -19,7 +19,7 @@ relevant **hasp-lvgl config:** (screen size 240x320)
 {"page":6,"id":10,"obj":"slider","x":212,"y":35,"w":20,"h":195,"adjustable":"true","min":0,"max":100}
 ```
 
-relevant **hasp-lvgl-custom-component config:**
+relevant **openHASP-custom-component config:**
 ```yaml
       - obj: "p6b2" # artist
         properties:
@@ -115,4 +115,4 @@ relevant **hasp-lvgl-custom-component config:**
               entity_id: media_player.sound_my_room
               volume_level: "{{ val | int / 100 }}"
 ```
-Note that the `val` value of the slider is multiplied and divided by 100 when read and set, because [LVGL only suppports integers](https://github.com/fvanroie/hasp-lvgl/issues/81) for object values. By multiplying and dividing by 100, it becomes possible to set volume between 0 and 1 as required by Home Assistant.
+Note that the `val` value of the slider is multiplied and divided by 100 when read and set, because [LVGL only suppports integers](https://github.com/HASwitchPlate/openHASP/issues/81) for object values. By multiplying and dividing by 100, it becomes possible to set volume between 0 and 1 as required by Home Assistant.
