@@ -1,21 +1,23 @@
 ## Media Player control
 
-![image](https://user-images.githubusercontent.com/1550668/113099789-cd785900-91fa-11eb-8a67-ca2f54e1d76e.png)<br>
+![kép](https://user-images.githubusercontent.com/1550668/113398099-58de1f80-939e-11eb-86ad-8bf2e6e67485.png)<br>
 The dropdown lists containing the available sources and sound modes of the player get populated automatically by the values existing on the player, also the actually selected value is in sync with the values selected in Home Assistant.<br>
 Player availability is shown by the opacity of the buttons. Player state (play/pause) is shown by the middle button.<br>
 UI theme set to `Hasp Light` in plate's web interface.
 
 relevant **hasp-lvgl config:** (screen size 240x320) 
 ```
-{"page":6,"id":2,"obj":"btn","x":5,"y":35,"w":230,"h":30,"text":"-","mode":"scroll","align":1,"text_color":"#FFFFFF","border_side":0,"enabled":0}
-{"page":6,"id":3,"obj":"btn","x":5,"y":70,"w":230,"h":30,"text":"-","mode":"scroll","align":1,"text_color":"#FFFFFF","border_side":0,"enabled":0}
-{"page":6,"id":4,"obj":"bar","x":5,"y":107,"w":230,"h":10,"min":0,"max":100}
-{"page":6,"id":5,"obj":"dropdown","x":5,"y":125,"w":130,"h":30,"options":"Source1\nSource2\nSource3"}
-{"page":6,"id":6,"obj":"dropdown","x":140,"y":125,"w":95,"h":30,"options":"Jazz\nPop\nRock"}
-{"page":6,"id":7,"obj":"btn","x":5,"y":170,"w":73,"h":60,"toggle":false,"text":"\uF048","text_font":28}
-{"page":6,"id":8,"obj":"btn","x":83,"y":170,"w":73,"h":60,"toggle":false,"text":"\uF04B","text_font":28}
-{"page":6,"id":9,"obj":"btn","x":161,"y":170,"w":73,"h":60,"toggle":false,"text":"\uF051","text_font":28}
-{"page":6,"id":10,"obj":"slider","x":8,"y":248,"w":224,"h":20,"adjustable":"true","min":0,"max":100}
+{"page":6,"id":1,"obj":"btn","x":0,"y":0,"w":240,"h":30,"text":"MY ROOM","value_font":22,"bg_color":"#2C3E50","text_color":"#FFFFFF","radius":0,"border_side":0,"enabled":0}
+{"page":6,"id":11,"obj":"obj","x":5,"y":35,"w":200,"h":70}
+{"page":6,"id":2,"obj":"label","x":5,"y":45,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
+{"page":6,"id":3,"obj":"label","x":5,"y":75,"w":200,"h":30,"text":"-","mode":"scroll","align":1}
+{"page":6,"id":4,"obj":"bar","x":5,"y":108,"w":200,"h":11,"min":0,"max":100}
+{"page":6,"id":5,"obj":"dropdown","x":5,"y":125,"w":120,"h":30,"options":"Source1\nSource2\nSource3"}
+{"page":6,"id":6,"obj":"dropdown","x":130,"y":125,"w":75,"h":30,"options":"Jazz\nPop\nRock"}
+{"page":6,"id":7,"obj":"btn","x":5,"y":170,"w":50,"h":60,"toggle":false,"text":"\uF048","text_font":28}
+{"page":6,"id":8,"obj":"btn","x":63,"y":170,"w":83,"h":60,"toggle":false,"text":"\uF04B","text_font":28}
+{"page":6,"id":9,"obj":"btn","x":154,"y":170,"w":50,"h":60,"toggle":false,"text":"\uF051","text_font":28}
+{"page":6,"id":10,"obj":"slider","x":212,"y":35,"w":20,"h":195,"adjustable":"true","min":0,"max":100}
 ```
 
 relevant **hasp-lvgl-custom-component config:**
