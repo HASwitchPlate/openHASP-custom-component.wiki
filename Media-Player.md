@@ -1,6 +1,6 @@
 ## Media Player control
 
-![kép](https://user-images.githubusercontent.com/1550668/113398099-58de1f80-939e-11eb-86ad-8bf2e6e67485.png)<br>
+![kép](https://user-images.githubusercontent.com/1550668/113398299-a9ee1380-939e-11eb-85f1-de0bb75b7dc3.png)<br>
 The dropdown lists containing the available sources and sound modes of the player get populated automatically by the values existing on the player, also the actually selected value is in sync with the values selected in Home Assistant.<br>
 Player availability is shown by the opacity of the buttons. Player state (play/pause) is shown by the middle button.<br>
 UI theme set to `Hasp Light` in plate's web interface.
