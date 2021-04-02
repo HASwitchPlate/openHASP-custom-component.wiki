@@ -9,12 +9,11 @@ The objects self-populate with the supported attributes of the climate in Home A
 
 relevant **hasp-lvgl config:** (screen size 240x320) 
 ```text
-{"page":2,"comment":"---------- Page 2 ----------"}
-{"obj":"arc","id":3,"x":20,"y":75,"w":200,"h":200,"min":180,"max":250,"border_side":0,"type":0,"rotation":0,"start_angle":135,"end_angle":45,"start_angle1":135,"end_angle1":45,"value_font":28,"value_color":"#2C3E50","adjustable":"true"}
-{"obj":"dropdown","id":4,"x":75,"y":235,"w":90,"h":30,"options":""}
-{"obj":"btn","id":5,"x":68,"y":162,"w":25,"h":25,"toggle":false,"text":"-","text_font":28,"align":1}
-{"obj":"btn","id":6,"x":147,"y":162,"w":25,"h":25,"toggle":false,"text":"+","text_font":28,"align":1}
-{"obj":"label","id":7,"x":60,"y":120,"w":120,"h":30,"text":"Status","align":1,"padh":50}
+{"page":2,"id":3,"obj":"arc","x":20,"y":75,"w":200,"h":200,"min":180,"max":250,"border_side":0,"type":0,"rotation":0,"start_angle":135,"end_angle":45,"start_angle1":135,"end_angle1":45,"value_font":28,"value_color":"#2C3E50","adjustable":"true"}
+{"page":2,"id":4,"obj":"dropdown","x":75,"y":235,"w":90,"h":30,"options":""}
+{"page":2,"id":5,"obj":"btn","x":68,"y":162,"w":25,"h":25,"toggle":false,"text":"-","text_font":28,"align":1}
+{"page":2,"id":6,"obj":"btn","x":147,"y":162,"w":25,"h":25,"toggle":false,"text":"+","text_font":28,"align":1}
+{"page":2,"id":7,"obj":"label","x":60,"y":120,"w":120,"h":30,"text":"Status","align":1,"padh":50}
 ```
 relevant **hasp-lvgl-custom-component config:**
 ```yaml
