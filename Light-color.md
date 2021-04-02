@@ -2,11 +2,11 @@
 ![image](https://user-images.githubusercontent.com/1550668/113122313-cad62d80-9213-11eb-8443-97be139a5a0b.png)<br>
 Have an RGB light in Home Assistant controlled by hasp-lvgl. In our example we use Lanbon L8's moodlight.
 
-relevant **hasp-lvgl config:**
+relevant **openHASP config:**
 
 `{"page":7,"id":3,"obj":"cpicker","x":20,"y":70,"w":200,"h":200}`
 
-relevant **hasp-lvgl-custom-component config:**
+relevant **openHASP-custom-component config:**
 ```yaml
       - obj: "p7b3" # color picker
         properties:
