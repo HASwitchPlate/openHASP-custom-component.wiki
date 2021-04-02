@@ -2,7 +2,7 @@
 ![picture](https://user-images.githubusercontent.com/1550668/112142921-77daf580-8bd7-11eb-9626-ebfb3423629d.png)
 <br>UI theme set to `Hasp Light` in plate's web interface. Two cover entities, each controlled by an up, stop and down button. The icon on the up and down buttons change color when covers move and set opacity when reached to limit. The stop button also shows the current percentage of the position.
 
-relevant **hasp-lvgl config:** (screen size 240x320) 
+relevant **openHASP config:** (screen size 240x320) 
 ```text
 {"page":1,"id":4,"obj":"btn","x":5,"y":140,"w":73,"h":60,"toggle":false,"text":"\uF077","text_font":28}
 {"page":1,"id":5,"obj":"btn","x":83,"y":140,"w":73,"h":60,"toggle":false,"value_str":"\uF04D","text_font":12,"text_color":"Teal","value_font":28,"value_color":"#FFFFFF"}
@@ -11,7 +11,7 @@ relevant **hasp-lvgl config:** (screen size 240x320)
 {"page":1,"id":8,"obj":"btn","x":83,"y":210,"w":73,"h":60,"toggle":false,"value_str":"\uF04D","text_font":12,"text_color":"teal","value_font":28,"value_color":"#FFFFFF"}
 {"page":1,"id":9,"obj":"btn","x":161,"y":210,"w":73,"h":60,"toggle":false,"text":"\uF078","text_font":28}
 ```
-relevant **hasp-lvgl-custom-component config:**
+relevant **openHASP-custom-component config:**
 ```yaml
       - obj: "p1b4"
         properties:
