@@ -5,10 +5,9 @@ The easiest example is to display the state of a clock and a temperature sensor 
 
 In hasp-lvgl create a label object to display the temperature value, a separate label object to display the unit and a third label object for the clock:
 ```
-{"page":0,"comment":"---------- All pages ----------"}
-{"obj":"label","id":4,"x":175,"y":5,"h":30,"w":45,"text":"00.0","align":2,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
-{"obj":"label","id":5,"x":220,"y":5,"h":30,"w":45,"text":"°C","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
-{"obj":"label","id":6,"x":3,"y":5,"h":30,"w":62,"text":"00:00","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
+{"page":0,"id":4,"obj":"label","x":175,"y":5,"h":30,"w":45,"text":"00.0","align":2,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
+{"page":0,"id":5,"obj":"label","x":220,"y":5,"h":30,"w":45,"text":"°C","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
+{"page":0,"id":6,"obj":"label","x":3,"y":5,"h":30,"w":62,"text":"00:00","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 ```
 In component configuration all you need for the objects is:
 ```yaml
@@ -24,8 +23,8 @@ In component configuration all you need for the objects is:
 ### Note:
 You can of course omit the second label object with the unit and use the same for both value and unit:
 ```
-{"page":0,"comment":"---------- All pages ----------"}
-{"obj":"label","id":4,"x":175,"y":5,"h":30,"w":62,"text":"00.0°C","align":2,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
+{"page":0,"id":4,"obj":"label","x":175,"y":5,"h":30,"w":62,"text":"00.0°C","align":2,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
+{"page":0,"id":6,"obj":"label","x":3,"y":5,"h":30,"w":62,"text":"00:00","align":0,"bg_color":"#2C3E50","text_color":"#FFFFFF"}
 ```
 In component configuration you will add the unit to the value using the template:
 ```yaml
