@@ -3,9 +3,9 @@ Home Assistant Lovelace-like appearance and functionality:<br>
 ![kép](https://user-images.githubusercontent.com/1550668/112620966-786aca80-8e29-11eb-8e9c-228f794586bb.png)<br>
 ![kép](https://user-images.githubusercontent.com/1550668/112621038-920c1200-8e29-11eb-97c0-0a9d162a4dcd.png)
 
-Currently you need to [compile your own](https://github.com/fvanroie/hasp-lvgl#cloning) hasp-lvgl firmware with [embedded MDI icons](https://github.com/nagyrobi/files/tree/main/MaterialDesignIcons-4-hasp-lvgl) to have this running.
+Currently you need to [compile your own](https://github.com/HASwitchPlate/openHASP#cloning) hasp-lvgl firmware with [embedded MDI icons](https://github.com/nagyrobi/files/tree/main/MaterialDesignIcons-4-hasp-lvgl) to have this running.
 
-relevant **hasp-lvgl config:** (screen size 240x320) 
+relevant **openHASP config:** (screen size 240x320) 
 ```
 {"page":5,"id":2,"obj":"label","x":10,"y":10,"w":30,"h":30,"text":"\u113d","align":1,"text_font":26}
 {"page":5,"id":3,"obj":"label","x":50,"y":13,"w":60,"h":30,"text":"My Cover","align":1,"text_font":16}
@@ -14,7 +14,7 @@ relevant **hasp-lvgl config:** (screen size 240x320)
 {"page":5,"id":6,"obj":"btn","x":205,"y":7,"w":30,"h":30,"toggle":false,"text":"\u0065","text_font":26,"bg_opa":0,"border_opa":0,"text_color":"black"}
 ```
 
-relevant **hasp-lvgl-custom-component config:**
+relevant **openHASP-custom-component config:**
 ```yaml
       - obj: "p5b2"
         properties:
